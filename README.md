@@ -1,16 +1,45 @@
-# search_test_api
+# Lista de Endereços
 
-A new Flutter project.
+Aplicativo Flutter para cadastro e gerenciamento de endereços, com busca de CEP por API, persistência no Firebase e operações de criação, edição, listagem e exclusão.
 
-## Getting Started
+## Funcionalidades
 
-This project is a starting point for a Flutter application.
+- Listagem de endereços cadastrados
+- Cadastro de novo endereço
+- Edição de endereço existente
+- Exclusão de registros
+- Busca automática de dados a partir do CEP
+- Componentes reutilizáveis de formulário e cartões
+- Persistência com Cloud Firestore
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologias
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter e Dart
+- Firebase Core, Cloud Firestore e Firebase Storage
+- GetX para estado e navegação
+- HTTP e HTTP Interceptor
+- Font Awesome Flutter
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Estrutura
+
+```text
+lib/src/
+  components/
+  controllers/
+  models/
+  services/
+  views/
+```
+
+## Como executar
+
+Pré-requisitos: Flutter instalado e Firebase configurado para a plataforma desejada.
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Objetivo
+
+Projeto de estudo focado em consumo de API, formulários, CRUD e integração do Flutter com serviços do Firebase.
